@@ -1,0 +1,16 @@
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+
+# Local config
+local.properties
+
+# Build outputs
+build/
+
+# OS
+.DS_Store
+Thumbs.db

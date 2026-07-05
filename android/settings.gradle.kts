@@ -24,5 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "MarketWake"
 include(":app")
-include(":app")
  

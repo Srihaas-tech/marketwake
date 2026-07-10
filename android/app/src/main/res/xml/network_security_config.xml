@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Configures cleartext traffic for local development loopback addresses -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+    </domain-config>
+    <!-- Global fallback to allow cleartext traffic if the domain match fails -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
